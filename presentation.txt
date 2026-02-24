@@ -1,0 +1,112 @@
+Visa For Lisa – Predicting Personal Loan Acceptance at Galaxy Bank
+
+Project Objective: Improve personal loan conversion rates through data-driven targeting
+
+
+Executive Summary
+-------------------
+Galaxy Bank wants to increase the conversion rate of personal loan offers made to its deposit customers.
+Using historical customer data, we analyzed customer behavior and built predictive models to identify customers most likely to accept a loan.
+Among the models tested, the Random Forest classifier performed best and can significantly improve marketing efficiency and conversion rates.
+
+
+ Business Problem
+-------------------
+Galaxy Bank currently offers personal loans to its deposit customers.
+However, not all customers accept these offers, resulting in wasted marketing effort and cost.
+The bank needs a way to predict which customers are most likely to accept a loan before making the offer.
+
+
+ Project Objective
+-------------------
+- Predict whether a customer will accept a personal loan
+- Compare multiple machine learning models
+- Recommend a model suitable for real-world marketing campaigns
+- Provide actionable insights to improve conversion rates
+
+
+ Dataset Overview
+-------------------
+The dataset contains customer demographic, financial, and banking behavior data.
+Key variables include:
+- Age, Experience, Family size
+- Income, Mortgage, Credit card spending
+- Education level
+- Banking products such as CD Account, Securities Account, Online banking
+
+Target Variable:
+- Personal Loan
+  - 1 = Loan accepted
+  - 0 = Loan not accepted
+
+
+ Data Exploration
+-------------------
+Exploratory Data Analysis revealed:
+- Loan acceptance rate is relatively low
+- Customers with higher income are more likely to accept loans
+- Education level influences loan acceptance
+- Customers with higher credit card spending show higher acceptance
+- Customers already using multiple bank products are more responsive
+
+
+ Modeling Approach
+-------------------
+The following models were implemented:
+- Linear Regression (baseline model)
+- Logistic Regression (classification model)
+- Random Forest Classifier (ensemble model)
+
+Models were evaluated using accuracy, precision, recall, and F1-score.
+
+
+ Model Performance Comparison
+-------------------------------
+Linear Regression performed poorly and is not ideal for classification tasks.
+Logistic Regression performed reasonably well and provided interpretable probabilities.
+Random Forest outperformed all other models across evaluation metrics.
+
+
+ Best Model: Random Forest
+----------------------------
+Reasons for selecting Random Forest:
+- Captures complex, non-linear customer behavior
+- Handles multiple influencing factors effectively
+- Reduces overfitting through ensemble learning
+- Provides strong predictive performance
+
+This model is best suited for deployment in marketing campaigns.
+
+
+ Key Business Insights
+-----------------------
+Important factors influencing loan acceptance include:
+- Income level
+- Credit card spending (CCAvg)
+- Education level
+- Mortgage status
+- Existing banking relationships
+
+These insights can be used to design targeted and personalized campaigns.
+
+
+ Business Recommendations
+----------------------------
+- Target customers with high predicted loan acceptance probability
+- Focus marketing resources on financially active customers
+- Personalize loan offers based on customer profile
+- Continuously retrain the model with new data
+
+
+ Expected Business Impact
+----------------------------
+- Higher personal loan conversion rates
+- Reduced marketing costs
+- Improved return on investment
+- Better data-driven decision-making
+
+
+ Conclusion
+--------------
+By using machine learning to predict loan acceptance, Galaxy Bank can significantly improve its marketing effectiveness.
+Deploying the Random Forest model will enable smarter targeting, higher conversions, and sustainable business growth.
